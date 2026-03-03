@@ -1,0 +1,227 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{DDFD8018-6941-4453-B9BA-4F8696E9367A}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Taylor</RootNamespace>
+    <AssemblyName>Taylor</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ALINE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ALINE.Designer.cs">
+      <DependentUpon>ALINE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BALLGOWN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BALLGOWN.Designer.cs">
+      <DependentUpon>BALLGOWN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Blazer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Blazer.Designer.cs">
+      <DependentUpon>Blazer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Gown.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Gown.Designer.cs">
+      <DependentUpon>Gown.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GreenAline.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GreenAline.Designer.cs">
+      <DependentUpon>GreenAline.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GreenBallGown.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GreenBallGown.Designer.cs">
+      <DependentUpon>GreenBallGown.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GreenGown.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GreenGown.Designer.cs">
+      <DependentUpon>GreenGown.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Payment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payment.Designer.cs">
+      <DependentUpon>Payment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RedAline.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RedAline.Designer.cs">
+      <DependentUpon>RedAline.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RedBallGown.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RedBallGown.Designer.cs">
+      <DependentUpon>RedBallGown.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RedBlazer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RedBlazer.Designer.cs">
+      <DependentUpon>RedBlazer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RedGown.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RedGown.Designer.cs">
+      <DependentUpon>RedGown.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Shipping.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Shipping.Designer.cs">
+      <DependentUpon>Shipping.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SkyBlue.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SkyBlue.Designer.cs">
+      <DependentUpon>SkyBlue.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SkyBlueBlazer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SkyBlueBlazer.Designer.cs">
+      <DependentUpon>SkyBlueBlazer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Women.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Women.Designer.cs">
+      <DependentUpon>Women.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="ALINE.resx">
+      <DependentUpon>ALINE.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BALLGOWN.resx">
+      <DependentUpon>BALLGOWN.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blazer.resx">
+      <DependentUpon>Blazer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Gown.resx">
+      <DependentUpon>Gown.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GreenAline.resx">
+      <DependentUpon>GreenAline.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GreenBallGown.resx">
+      <DependentUpon>GreenBallGown.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GreenGown.resx">
+      <DependentUpon>GreenGown.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment.resx">
+      <DependentUpon>Payment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="RedAline.resx">
+      <DependentUpon>RedAline.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RedBallGown.resx">
+      <DependentUpon>RedBallGown.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RedBlazer.resx">
+      <DependentUpon>RedBlazer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RedGown.resx">
+      <DependentUpon>RedGown.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Shipping.resx">
+      <DependentUpon>Shipping.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SkyBlue.resx">
+      <DependentUpon>SkyBlue.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SkyBlueBlazer.resx">
+      <DependentUpon>SkyBlueBlazer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Women.resx">
+      <DependentUpon>Women.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
